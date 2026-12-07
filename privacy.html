@@ -60,7 +60,7 @@
     <div class="container">
       <div class="page-header__content text-center">
         <h1 class="reveal">Privacy <span class="text-gradient">Policy</span></h1>
-        <p class="mt-16 reveal reveal--delay-1 text-muted">Last updated: October 7, 2026</p>
+        <p class="mt-16 reveal reveal--delay-1 text-muted">Last updated: December 8, 2026</p>
       </div>
     </div>
   </section>
@@ -97,16 +97,16 @@
           <p>We collect only the minimum data necessary to provide our Service.</p>
           <p><strong>Information you provide to us:</strong></p>
           <ul>
-            <li><strong>Account information:</strong> When you create an account, we collect your phone number, display name, and optional profile photo. Your phone number is used for authentication via Firebase Authentication.</li>
-            <li><strong>Voice messages:</strong> Voice messages you send are encrypted end-to-end using AES-256-GCM before they leave your device. We cannot access the contents of your private voice messages. Encrypted voice files are temporarily stored on our servers for delivery and automatically deleted after successful delivery or after 30 days, whichever comes first.</li>
-            <li><strong>Public voice posts:</strong> Content you choose to post publicly to the Voice Feed is, by design, visible to other users and is not end-to-end encrypted.</li>
+            <li><strong>Account information:</strong> When you create an account, we collect your phone number, display name, and optional profile photo. Your phone number is used to verify your identity and sign you in.</li>
+            <li><strong>Voice messages:</strong> Private voice messages are encrypted on your device before they are sent, and we cannot access their contents. They are held securely only for as long as needed to deliver them and are automatically deleted after successful delivery or after 30 days, whichever comes first.</li>
+            <li><strong>Public voice posts:</strong> Content you choose to post publicly to the Voice Feed is, by design, visible to other users.</li>
             <li><strong>Support communications:</strong> If you contact us, we collect the information you provide (such as your email address and the content of your message) in order to respond.</li>
           </ul>
           <p><strong>Information we collect automatically:</strong></p>
           <ul>
-            <li><strong>Device information:</strong> A Firebase Cloud Messaging (FCM) token to deliver push notifications, plus basic device information (device model, operating system version, app version, language, and time zone) for debugging and compatibility purposes.</li>
-            <li><strong>Usage analytics:</strong> We use Firebase Analytics and Crashlytics to collect aggregated, pseudonymized usage data such as feature usage frequency, session duration, and crash reports. This data does not include the content of your messages.</li>
-            <li><strong>Log data:</strong> Our servers automatically record limited technical logs (such as IP address, request timestamps, and error codes) needed to operate, secure, and troubleshoot the Service.</li>
+            <li><strong>Device information:</strong> A device identifier that lets us send you notifications, plus basic device information (such as device model, operating system version, app version, language, and time zone) to keep the app working properly on your device.</li>
+            <li><strong>Usage information:</strong> We collect general information about how the app is used, such as which features are used and when the app stops working unexpectedly, to help us improve the Service. This does not include the content of your messages.</li>
+            <li><strong>Activity records:</strong> We keep limited records of how the Service is accessed, which help us keep it secure and fix problems.</li>
           </ul>
           <p>We do not request access to your contacts, location, photos, or files except where a specific feature requires it, and only with your explicit permission through your device's operating system.</p>
 
@@ -119,7 +119,7 @@
             <li>Operate social features you choose to use, such as the Voice Feed</li>
             <li>Send push notifications about new messages and important Service updates</li>
             <li>Process subscription purchases and manage entitlements (see Section 10)</li>
-            <li>Diagnose technical issues, monitor performance, and fix bugs</li>
+            <li>Fix problems and keep the Service running smoothly</li>
             <li>Detect, prevent, and respond to fraud, abuse, and security incidents</li>
             <li>Enforce our Terms of Service and comply with legal obligations</li>
           </ul>
@@ -137,7 +137,7 @@
           <h3 id="data-sharing">4. How We Share Information</h3>
           <p>We do not sell, rent, or trade your personal information. We share data only in the following circumstances:</p>
           <ul>
-            <li><strong>Service providers:</strong> We use Firebase (Google LLC) for authentication, push notifications (FCM), analytics, and crash reporting, and cloud infrastructure providers to temporarily store encrypted voice files for delivery. These providers process data on our behalf under contractual data-protection obligations.</li>
+            <li><strong>Service providers:</strong> We work with trusted service providers who help us run the Service, for example to sign you in, send notifications, understand app usage, and securely deliver messages. They may use your data only to provide services to us and are contractually required to protect it.</li>
             <li><strong>App stores and payment processors:</strong> Subscription purchases are processed by Apple (App Store) or Google (Google Play). We receive transaction confirmations and entitlement status, never your full payment details.</li>
             <li><strong>Other users:</strong> Your display name, profile photo, and any content you post publicly are visible to other users as part of the Service's normal operation.</li>
             <li><strong>Legal requirements:</strong> We may disclose data if required by law, court order, or valid legal process, or to protect the rights, safety, and security of VoiceGab, our users, or the public. Because private voice messages are end-to-end encrypted, we cannot provide their contents.</li>
@@ -145,30 +145,29 @@
           </ul>
 
           <h3 id="transfers">5. International Data Transfers</h3>
-          <p>Our servers and service providers may be located in countries other than your own, including the United States. Where we transfer personal data internationally, we rely on appropriate safeguards such as Standard Contractual Clauses approved by the European Commission, adequacy decisions, or other lawful transfer mechanisms, and we require recipients to protect your data to the standard described in this Policy.</p>
+          <p>We and our service providers may process your information in countries other than your own, including the United States. Where we transfer personal data internationally, we rely on appropriate safeguards such as Standard Contractual Clauses approved by the European Commission, adequacy decisions, or other lawful transfer mechanisms, and we require recipients to protect your data to the standard described in this Policy.</p>
 
           <h3 id="data-retention">6. Data Retention</h3>
           <p>We retain your data only as long as necessary:</p>
           <ul>
             <li><strong>Account data:</strong> Retained while your account is active; deleted within 30 days of an account deletion request</li>
-            <li><strong>Encrypted voice messages:</strong> Deleted from servers after successful delivery or after 30 days, whichever comes first</li>
+            <li><strong>Private voice messages:</strong> Deleted after successful delivery or after 30 days, whichever comes first</li>
             <li><strong>Public voice posts:</strong> Retained until you delete them or your account is deleted</li>
-            <li><strong>Analytics data:</strong> Pseudonymized and retained for up to 14 months</li>
-            <li><strong>Server logs:</strong> Retained for up to 90 days for security and troubleshooting</li>
+            <li><strong>Usage information:</strong> Retained for up to 14 months</li>
+            <li><strong>Activity records:</strong> Retained for up to 90 days for security and troubleshooting</li>
             <li><strong>Transaction records:</strong> Retained as required by tax and accounting laws</li>
-            <li><strong>FCM tokens:</strong> Updated automatically; old tokens are discarded</li>
+            <li><strong>Device identifiers:</strong> Replaced automatically; old ones are discarded</li>
           </ul>
           <p>We may retain limited data for longer where necessary to comply with legal obligations, resolve disputes, or enforce our agreements.</p>
 
           <h3 id="security">7. Security</h3>
-          <p>Security is at the core of VoiceGab's architecture:</p>
+          <p>We take the security of your information seriously and use industry-standard safeguards to protect it:</p>
           <ul>
-            <li>All private voice messages are encrypted with AES-256-GCM before leaving your device</li>
-            <li>Your local database is encrypted with SQLCipher (256K PBKDF2 iterations)</li>
-            <li>All network communication uses certificate-pinned HTTPS with TLS 1.3</li>
-            <li>API requests are signed with HMAC-SHA256 to prevent replay attacks</li>
-            <li>No plaintext voice files are ever written to disk</li>
-            <li>We never store your passwords — authentication is handled via Firebase</li>
+            <li>Private voice messages are encrypted on your device before they are sent, so only the intended recipients can listen to them</li>
+            <li>Information the app keeps on your device is protected</li>
+            <li>Information sent between the app and our Service travels over secure, encrypted connections</li>
+            <li>We use safeguards to detect and prevent tampering, misuse, and unauthorized access</li>
+            <li>We do not ask for or store a password for your account</li>
           </ul>
           <p>No method of transmission or storage is 100% secure. If we become aware of a data breach affecting your personal information, we will notify you and the relevant authorities as required by applicable law.</p>
 
@@ -190,10 +189,10 @@
           <p>VoiceGab is not intended for children under the age of 13 (or the applicable age of digital consent in your jurisdiction, which may be up to 16). We do not knowingly collect personal information from children. If you believe a child has provided us personal information, please contact us; if we become aware that we have collected data from a child under the age threshold, we will delete it promptly.</p>
 
           <h3 id="payments">10. Subscriptions &amp; Payments</h3>
-          <p>VoiceGab may offer optional paid subscriptions or in-app purchases. All payments are processed by the app store through which you downloaded the app (Apple App Store or Google Play). We never receive or store your credit card number or full payment details — we receive only a transaction confirmation and the information needed to activate your entitlement (such as a purchase token, product identifier, and subscription status). Billing, renewal, and refunds are governed by the applicable app store's terms; see our Terms of Service for details.</p>
+          <p>VoiceGab may offer optional paid subscriptions or in-app purchases. All payments are processed by the app store through which you downloaded the app (Apple App Store or Google Play). We never receive or store your credit card number or full payment details — we receive only a transaction confirmation and the information needed to activate your entitlement (such as what you purchased and your subscription status). Billing, renewal, and refunds are governed by the applicable app store's terms; see our Terms of Service for details.</p>
 
           <h3 id="cookies">11. Our Website &amp; Cookies</h3>
-          <p>Our website (voicegab.com) is a static informational site. It does not set advertising or tracking cookies. It uses strictly necessary local storage only to remember your cookie-banner choice, and loads fonts from Google Fonts, which involves your browser sending standard request data (such as your IP address) to Google. For details, see our <a href="cookies.html" style="color:var(--accent-glow);">Cookie Policy</a>.</p>
+          <p>Our website (voicegab.com) is an informational site. It does not set advertising or tracking cookies; it only remembers your cookie choice so we don't ask you again. Like any website, our site and the providers that help us deliver it receive basic information your browser sends automatically when you visit. For details, see our <a href="cookies.html" style="color:var(--accent-glow);">Cookie Policy</a>.</p>
 
           <h3 id="changes">12. Changes to This Policy</h3>
           <p>We may update this Privacy Policy from time to time. If we make material changes, we will notify you through the app, by email, or by prominent notice on our website before the changes take effect. The "Last updated" date at the top of this page indicates when this Policy was last revised. Your continued use of the Service after changes become effective constitutes acceptance of the updated Policy.</p>
