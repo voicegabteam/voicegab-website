@@ -653,6 +653,18 @@
   transition: color 0.2s;
 }
 .legal-toc a:hover { color: var(--text-primary); }
+.legal-note {
+  background: var(--glass-bg);
+  border: var(--glass-border);
+  border-left: 3px solid var(--accent-glow);
+  border-radius: var(--radius-md, 12px);
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.7;
+}
+.legal-note strong { color: var(--text-primary); }
 
 /* ─── 404 Page ─── */
 .error-page {
